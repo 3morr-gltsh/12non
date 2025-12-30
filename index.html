@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>part II ينونييييي</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      background: linear-gradient(135deg, #fff5f7, #ffe6f2);
+      min-height: 100vh;
+      overflow-x: hidden;
+      position: relative;
+      padding-bottom: 80px;
+    }
+
+    /* خلفية متحركة — هالو كيتي + شاورما */
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background-image: 
+        url('https://i.pinimg.com/originals/41/10/e1/4110e10dff8030f0579001e624f19faf.png'),
+        url('https://decostickerstore.b-cdn.net/wp-content/uploads/2023/01/Sticker-autocollant-Hello-Kitty-Deco-Sticker-Store-380.png?width=437');
+      background-size: 200px, 150px;
+      background-repeat: repeat, repeat;
+      background-position: 0 0, 100px 100px;
+      opacity: 0.08;
+      pointer-events: none;
+      z-index: -2;
+      animation: float 20s linear infinite;
+    }
+
+    @keyframes float {
+      0% { background-position: 0 0, 100px 100px; }
+      100% { background-position: 200px 200px, 0 0; }
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      color: #ff4081;
+      text-shadow: 2px 2px 6px rgba(255, 105, 180, 0.3);
+      position: relative;
+    }
+
+    h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      font-size: 1.3rem;
+      color: #e91e63;
+    }
+
+    /* زر الصوت */
+    #audio-toggle {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: linear-gradient(45deg, #ff4081, #ff80ab);
+      color: white;
+      border: none;
+      font-size: 24px;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(255, 128, 171, 0.5);
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .message-box {
+      max-width: 800px;
+      margin: 30px auto;
+      padding: 25px;
+      background: rgba(255, 240, 245, 0.8);
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(255, 105, 180, 0.2);
+      border: 3px dashed #ffb6c1;
+      font-size: 1.4rem;
+      line-height: 2;
+      text-align: center;
+    }
+
+    .message {
+      margin: 20px 0;
+      padding: 15px;
+      background: white;
+      border-radius: 16px;
+      color: #d81b60;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .message::before {
+      content: '🎀 ';
+      position: absolute;
+      left: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 1.4em;
+      opacity: 0.5;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      color: #e91e63;
+      font-size: 1.2rem;
+      margin-top: 20px;
+    }
+
+    /* أمطار الفيونكات */
+    .bow {
+      position: absolute;
+      font-size: 24px;
+      pointer-events: none;
+      user-select: none;
+      z-index: 100;
+      animation: fall linear forwards;
+    }
+
+    @keyframes fall {
+      to {
+        transform: translateY(105vh) rotate(360deg);
+      }
+    }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 2rem; }
+      .message-box { font-size: 1.2rem; }
+      #audio-toggle { width: 50px; height: 50px; font-size: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>part II يولا يولا</h1>
+    <p class="subtitle">اتمني يعجبك و تكوني مبسوطه و اشوفك دايما مبسوطهه 💖</p>
+  </header>
+
+  <div class="message-box">
+    <div class="message">وييييييي بحبك 💞
+      بحبك والله بحبك بكل الطرق الممكنه والله و هتفضلي اجمل و احلي حاجه عندي ينوني يحببتي انتي و بس ولا هيملي عيني غيرك مين ما كان ولا عمري هزهق منك ولا عمري هسيبك ولو لثانيه انتي اغلي و اجمل و احلي حلجه عندي انتي وبسسس
+    </div>
+    <div class="message">وييييي كمان مرا بحبك 🌸
+      عارفه انا بجد بحبك و مقدرش ابدا ابدا اشوفك زعلانه ولا اسيبك لوحدك ولو لثانيه واحده انتي اغلي و احلي و اجمل ما  ليا والله و بحبك و بحب قعدتك جنبي و معايا و عمري مقدر اعيش من غيرك انتي و بسسس
+    </div>
+    <div class="message"> 🎀
+      انتب نور عيوني والله و اغلي ما ليا ليا انا و بس و مستحيل افرط فيكي ولا اخلي حد يبصلك بطرف عينه حتي لو شات جي بي تي انتي ليا انا وبس و مستحيل افرط فيكي ولو لثانيه واحدهه حتييي
+    </div>
+    <div class="message">عندنا فضائيه عندنا فضائيه 👽🎀
+      بحب هزارنا و كلامنا و كل حاجه بينا و بحبك انتي شخصيا بجد و هفضل جنبك ز معاكي لحد مشعري يبيض و اخرف و يجيلي زهيمر و انسي كل حاجه و كل مشوفك احبك تاني من الاوللل ويييييييي
+    </div>
+    <div class="message">
+بحبك زبحب زوقك و لحل صوتك و بحب كل حاجه فيكي دنا يبختي بيكي والله بكل الطرق
+    </div>
+    <div class="message"> ❤️
+      كل الكلام اللي جوايا مش كفايه و ميكفيش حتي الكلام اللي بكتبه برضو مش كفايه و ميكفيش مفيش حاجه تبين او تثبت قد ايه انا بحبك و عيني ليكي انتي وبس يكل و اغلي ما ليا انا
+    </div>
+    <div class="message">🎀
+      عارفه انا بحبك اكتر ما بحب ننفسي والله و بحبك عااا بحبك كمان مرااا هيهيهي </div>
+    </div>
+
+  <footer>
+    <p>ياتي ياتي احلي نوني انتي كل سنه و انتي معايا 🎇</p>
+  </footer>
+
+  <!-- زر الصوت -->
+  <button id="audio-toggle" title="تشغيل/إيقاف الموسيقى">🎵</button>
+
+  <!-- الصوت (ملفك ممكن يكون local، فخلي بالك من المسار) -->
+  <audio id="bg-music" preload="auto" loop>
+    <source src="D:\projects\renada 2025_12_31\part II\song.mp3" type="audio/mpeg">
+    متصفحك ميدعمش الصوت 😢
+  </audio>
+
+  <script>
+    const audio = document.getElementById('bg-music');
+    const toggleBtn = document.getElementById('audio-toggle');
+
+    // أول تفاعل من المستخدم (أي ضغطة أو scroll) → نشغّل الصوت (عشان autoplay policy)
+    const enableAudio = () => {
+      if (audio.paused) {
+        audio.muted = false;
+        audio.play().catch(e => console.warn("تم رفض التشغيل التلقائي — اضغط على الزر"));
+      }
+      // نشيل الـ listeners بعد أول تفاعل (عشان متتكررش)
+      document.body.removeEventListener('click', enableAudio);
+      document.body.removeEventListener('touchstart', enableAudio);
+      window.removeEventListener('scroll', enableAudio);
+    };
+
+    // سجّل أول تفاعل (حتى لو مش على الزر)
+    document.body.addEventListener('click', enableAudio, { once: true });
+    document.body.addEventListener('touchstart', enableAudio, { once: true });
+    window.addEventListener('scroll', enableAudio, { once: true });
+
+    // تشغيل/إيقاف بالزر
+    toggleBtn.addEventListener('click', (e) => {
+      e.stopPropagation(); // منع تشغيل مزدوج
+      if (audio.paused) {
+        enableAudio(); // تأمين التشغيل
+        toggleBtn.innerHTML = '🔇';
+        toggleBtn.title = 'إيقاف الموسيقى';
+      } else {
+        audio.pause();
+        toggleBtn.innerHTML = '🎵';
+        toggleBtn.title = 'تشغيل الموسيقى';
+      }
+    });
+
+    // --- أمطار الفيونكات ---
+    function createBow() {
+      const bow = document.createElement('div');
+      bow.innerHTML = '🎀';
+      bow.className = 'bow';
+      
+      const size = Math.random() * 20 + 15;
+      bow.style.fontSize = `${size}px`;
+      bow.style.color = `hsl(${Math.random() * 30 + 330}, 80%, 70%)`; // ورديات
+      bow.style.left = `${Math.random() * 100}vw`;
+      bow.style.top = '-50px';
+      
+      const duration = Math.random() * 5 + 4;
+      bow.style.animationDuration = `${duration}s`;
+      
+      document.body.appendChild(bow);
+
+      setTimeout(() => {
+        bow.remove();
+      }, duration * 1000);
+    }
+
+    // أول دفعة فوري
+    for (let i = 0; i < 12; i++) setTimeout(createBow, i * 300);
+    // ثم دوري
+    setInterval(createBow, 400);
+  </script>
+
+</body>
+</html>
